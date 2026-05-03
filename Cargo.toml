@@ -6,6 +6,9 @@ description = "A Rust library for AI agents to create, manage, and execute Bitco
 license = "MIT OR Apache-2.0"
 authors = ["AI Union Bounty Contributor"]
 repository = "https://github.com/ai-union/ai-agent-bitcoin-escrow"
+homepage = "https://github.com/ai-union/ai-agent-bitcoin-escrow"
+documentation = "https://docs.rs/ai-agent-bitcoin-escrow"
+readme = "README.md"
 keywords = ["bitcoin", "escrow", "multisig", "ai-agent", "autonomy"]
 categories = ["cryptography::cryptocurrencies", "api-bindings"]
 
