@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"fn":["create_participant","generate_keypair"],"struct":["MultisigConfig","MultisigPSBT","MultisigWallet"]};

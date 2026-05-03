@@ -1,0 +1,40 @@
+[package]
+name = "ai-agent-bitcoin-escrow"
+version = "0.1.0"
+edition = "2021"
+description = "A Rust library for AI agents to create, manage, and execute Bitcoin escrow contracts using multisig"
+license = "MIT OR Apache-2.0"
+authors = ["AI Union Bounty Contributor"]
+repository = "https://github.com/ai-union/ai-agent-bitcoin-escrow"
+keywords = ["bitcoin", "escrow", "multisig", "ai-agent", "autonomy"]
+categories = ["cryptography::cryptocurrencies", "api-bindings"]
+
+[dependencies]
+bitcoin = { version = "0.32", features = ["serde", "rand-std"] }
+bdk_wallet = { version = "1.0", features = ["rusqlite", "all-keys"] }
+bdk_chain = "0.21"
+miniscript = { version = "12", features = ["serde"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+chrono = { version = "0.4", features = ["serde"] }
+thiserror = "2.0"
+log = "0.4"
+tokio = { version = "1", features = ["full"], optional = true }
+async-trait = "0.1"
+hex = "0.4"
+uuid = { version = "1.0", features = ["v4", "serde"] }
+reqwest = { version = "0.12", features = ["json"] }
+
+[dev-dependencies]
+tokio = { version = "1", features = ["full"] }
+tokio-test = "0.4"
+env_logger = "0.11"
+
+[features]
+default = ["std"]
+std = []
+async = ["tokio"]
+
+[lib]
+name = "ai_agent_bitcoin_escrow"
+path = "src/lib.rs"
