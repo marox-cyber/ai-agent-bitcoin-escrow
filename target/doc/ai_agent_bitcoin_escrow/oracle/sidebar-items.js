@@ -1,1 +1,0 @@
-window.SIDEBAR_ITEMS = {"enum":["OracleValue"],"mod":["predefined"],"struct":["HTTPOracle","HTTPOracleConfig","OracleEvent","OracleRegistry"]};

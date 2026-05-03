@@ -1,1 +1,0 @@
-window.SIDEBAR_ITEMS = {"fn":["bitcoin_price_oracle","mock_oracle"]};
